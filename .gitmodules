@@ -22,3 +22,6 @@
 [submodule "microtvm-gvsoc-template"]
 	path = microtvm-gvsoc-template
 	url = git@github.com:PhilippvK/microtvm-gvsoc-template.git
+[submodule "microtvm-cv32e40p-template"]
+	path = microtvm-cv32e40p-template
+	url = https://github.com/PhilippvK/microtvm-cv32e40p-template.git

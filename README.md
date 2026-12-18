@@ -7,6 +7,7 @@ This repository is a wrapper around several microTVM project templates. Each tem
 | Template                       | Notes                         |
 | ------------------------------ | ----------------------------- |
 | `microtvm-cfu-template`        | Targeting [CDU Playground](https://cfu-playground.readthedocs.io/en/latest/) Renode, Verilator & FPGA Targets |
+| `microtvm-cv32e40p-template` | OpenHW CV32E40P RTL with CORE-V instructions, Verilator and microTVM CRT RPC |
 | `microtvm-espidf-template`     | Targeting [ESP-IDF](https://github.com/espressif/esp-idf) Targets (ESP32-C3,...) |
 | `microtvm-etiss-perf-template` | Targeting [ETISS Perf Sim](https://github.com/tum-ei-eda/PerformanceSimulation_workspace)                              |
 | `microtvm-etiss-template`      | Targeting [ETISS](https://github.com/tum-ei-eda/etiss)                              |
